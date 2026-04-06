@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Access Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f4f7fb;
+      color: #1e293b;
+    }
+
+    .container {
+      width: min(680px, 92vw);
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+      text-align: center;
+    }
+
+    .button-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .link-button {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: #2563eb;
+      color: #fff;
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .link-button:hover {
+      background: #1d4ed8;
+      transform: translateY(-1px);
+    }
+
+    .link-button:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Website Quick Links</h1>
+    <section class="button-grid">
+      <a
+        class="link-button"
+        href="https://arenafe.dialerhosting.com/a3re4na/realtime_report.php?RR=10&DB=0&groups[]=1001&user_group_filter[]=ALL-GROUPS&adastats=1&SIPmonitorLINK=&IAXmonitorLINK=&usergroup=&UGdisplay=0&UidORname=1&orderby=timeup&SERVdisplay=0&CALLSdisplay=1&PHONEdisplay=0&CUSTPHONEdisplay=0&with_inbound=Y&monitor_active=MONITOR&monitor_phone=8001&ALLINGROUPstats=&DROPINGROUPstats=0&NOLEADSalert=&CARRIERstats=0&PRESETstats=0&AGENTtimeSTATS=0&INGROUPcolorOVERRIDE=0&droppedOFtotal=0&report_display_type=TEXT"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        FE DIALER
+      </a>
+
+      <a
+        class="link-button"
+        href="https://docs.google.com/spreadsheets/d/120cUj3gdEGgs2E6wiOS7ImctF2Z-Q7JjnIkHIV3AIu4/edit?pli=1&gid=446081859#gid=446081859"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ASMARS FE SHEET
+      </a>
+
+      <a
+        class="link-button"
+        href="https://docs.google.com/spreadsheets/d/1jYAOK8nFRNDeccitMuDpFMBwfwhrfeTs9YiEyj_MvLM/edit?gid=1841846803#gid=1841846803"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        SAKIS FE SHEET
+      </a>
+    </section>
+  </main>
+</body>
+</html>
